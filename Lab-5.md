@@ -6,7 +6,8 @@
     - plugins
     - dependencies
 ## Part 2
-2. a)
+2. 
+- a)
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] ------------------------< edu.studio:maven-lab >------------------------
@@ -23,10 +24,11 @@
 [INFO] Total time:  1.104 s
 [INFO] Finished at: 2021-10-26T13:32:57-04:00
 [INFO] ------------------------------------------------------------------------
-3. a) yes
-   b) target/classes
-   c) 1 complied source class and 0 compiled test classes. This is exactly what I was expecting because it is what was said in the console output.
-   d) 
+3. 
+- a) yes
+- b) target/classes
+- c) 1 complied source class and 0 compiled test classes. This is exactly what I was expecting because it is what was said in the console output.
+- d) 
 [INFO] Scanning for projects...
 [INFO] 
 [INFO] ------------------------< edu.studio:maven-lab >------------------------
@@ -53,9 +55,9 @@
 5. a) Yes. target/classes and target/test-classes
    <br>b) yes.</br>
    <br>c) 1 test, edu.studio.sample.SampleTest</br>
-   <br>d) maven-resources-plugin<br/>
-      <br>maven-compiler-plugin<br/>
-      <br>maven-surefire-plugin<br/>
+   d) - maven-resources-plugin
+      - maven-compiler-plugin
+      - maven-surefire-plugin
 6. a) Building jar: /Users/elizaclimo/software-studio/lab5-maven-5930-f21-elizaclimo/target/maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar
-   b) maven-clean-plugin
-   c)
+   <br>b) maven-clean-plugin<br/>
+   <br>c)<br/>
