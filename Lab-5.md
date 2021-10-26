@@ -51,8 +51,8 @@
 [INFO] ------------------------------------------------------------------------
 4. there are no classes in the folder.
 5. a) Yes. target/classes and target/test-classes
-   b) yes.
-   c) 1 test, edu.studio.sample.SampleTest
+   <br>b) yes.</br>
+   <br>c) 1 test, edu.studio.sample.SampleTest</br>
    d) maven-resources-plugin
       maven-compiler-plugin
       maven-surefire-plugin
