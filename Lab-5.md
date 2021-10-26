@@ -53,9 +53,9 @@
 5. a) Yes. target/classes and target/test-classes
    <br>b) yes.</br>
    <br>c) 1 test, edu.studio.sample.SampleTest</br>
-   d) maven-resources-plugin
-      maven-compiler-plugin
-      maven-surefire-plugin
+   <br>d) maven-resources-plugin<br/>
+      <br>maven-compiler-plugin<br/>
+      <br>maven-surefire-plugin<br/>
 6. a) Building jar: /Users/elizaclimo/software-studio/lab5-maven-5930-f21-elizaclimo/target/maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar
    b) maven-clean-plugin
    c)
