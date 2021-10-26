@@ -56,7 +56,8 @@
 - a) Yes. target/classes and target/test-classes
 - b) yes.
 - c) 1 test, edu.studio.sample.SampleTest
-- d) - maven-resources-plugin
+- d) 
+     - maven-resources-plugin
      - maven-compiler-plugin
      - maven-surefire-plugin
 6. 
