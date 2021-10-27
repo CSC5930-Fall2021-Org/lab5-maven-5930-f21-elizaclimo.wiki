@@ -63,4 +63,6 @@
 6. 
 - a) Building jar: /Users/elizaclimo/software-studio/lab5-maven-5930-f21-elizaclimo/target/maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar
 - b) maven-clean-plugin
-- c)
+7. 
+- b) Error: Could not find or load main class dependencies.jar
+Caused by: java.lang.ClassNotFoundException: dependencies.jar
