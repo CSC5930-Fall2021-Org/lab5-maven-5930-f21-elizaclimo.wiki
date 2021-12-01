@@ -1,1 +1,0 @@
-![](/Users/elizaclimo/Desktop/Screen Shot 2021-11-30 at 11.20.41 PM.png)
